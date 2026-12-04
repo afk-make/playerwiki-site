@@ -26,7 +26,8 @@ title: "Bromsgrove D&D"
 
 | Date     | Session | Game Date            | Quest               |
 | -------- | ------- | -------------------- | ------------------- |
-| 18/11/26 | 0       | 19th April 1459      | Highgrove Wolf Hunt |
-| 25/11/26 | 1       | 19th-20th April 1459 | Highgrove Wolf Hunt |
 | 02/12/26 | 2       | 20th-21st April 1459 | Egg Thief!          |
-|          |         |                      |                     |
+| 25/11/26 | 1       | 19th-20th April 1459 | Highgrove Wolf Hunt |
+| 18/11/26 | 0       | 19th April 1459      | Highgrove Wolf Hunt |
+
+
