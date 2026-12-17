@@ -25,7 +25,7 @@ title: "Bromsgrove D&D"
 
 ## Timeline
 
-Theo's Scrapbook 
+[[Theo's Scrapbook]] 
 
 | Date     | Session | Game Date            | Quest                    |
 | -------- | ------- | -------------------- | ------------------------ |
